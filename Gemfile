@@ -58,7 +58,7 @@ group :system_tests do
   gem 'beaker',                       '7.9.0',  :require => false
   gem 'beaker-docker',                '3.2.0',  :require => false
   gem 'beaker-module_install_helper', '0.1.7',  :require => false
-  gem 'beaker-puppet',                '4.4.3',  :require => false
+  gem 'beaker-puppet',                '4.4.4',  :require => false
   gem 'beaker-puppet_install_helper', '0.9.4',  :require => false
   gem 'beaker-rspec',                 '9.1.0',  :require => false
   gem 'serverspec',                   '2.43.0', :require => false
