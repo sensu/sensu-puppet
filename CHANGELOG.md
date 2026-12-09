@@ -1,5 +1,26 @@
 # Changelog
 
+## [v5.12.0](https://github.com/sensu/sensu-puppet/tree/v5.12.0) (2026-12-09)
+
+[Full Changelog](https://github.com/sensu/sensu-puppet/compare/v5.11.1...v5.12.0)
+
+### Fixed
+
+- 🐛 fix\(ci\): unfreeze openssl params via tracepoint [\#1363](https://github.com/sensu/sensu-puppet/pull/1363) ([sourabhpatel-sumo](https://github.com/sourabhpatel-sumo))
+
+### Merged Pull Requests
+
+- 🔧 chore\(deps\): drop json \< 3.0 pin [\#1370](https://github.com/sensu/sensu-puppet/pull/1370) ([sourabhpatel-sumo](https://github.com/sourabhpatel-sumo))
+- Update beaker-puppet requirement from 4.4.3 to 4.4.4 [\#1369](https://github.com/sensu/sensu-puppet/pull/1369) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Update simp-beaker-helpers requirement from 3.1.1 to 3.2.0 [\#1366](https://github.com/sensu/sensu-puppet/pull/1366) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Update beaker requirement from 7.7.0 to 7.9.0 [\#1365](https://github.com/sensu/sensu-puppet/pull/1365) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Update beaker-docker requirement from 3.1.3 to 3.2.0 [\#1364](https://github.com/sensu/sensu-puppet/pull/1364) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Revert "updating workflow pipeline" [\#1352](https://github.com/sensu/sensu-puppet/pull/1352) ([rakibhossainctr](https://github.com/rakibhossainctr))
+- updating workflow pipeline [\#1351](https://github.com/sensu/sensu-puppet/pull/1351) ([rakibhossainctr](https://github.com/rakibhossainctr))
+- Revert "Metadata updates / Dependency testing \(Puppet8 support\)" [\#1350](https://github.com/sensu/sensu-puppet/pull/1350) ([paragchak-sumo](https://github.com/paragchak-sumo))
+- Metadata updates / Dependency testing \(Puppet8 support\) [\#1342](https://github.com/sensu/sensu-puppet/pull/1342) ([thepro101](https://github.com/thepro101))
+- Puppet8 [\#1339](https://github.com/sensu/sensu-puppet/pull/1339) ([davidphay](https://github.com/davidphay))
+
 ## [v5.11.1](https://github.com/sensu/sensu-puppet/tree/v5.11.1) (2023-03-24)
 
 [Full Changelog](https://github.com/sensu/sensu-puppet/compare/v5.11.0...v5.11.1)
@@ -213,85 +234,25 @@
 
 [Full Changelog](https://github.com/sensu/sensu-puppet/compare/v4.10.0...v4.11.0)
 
-### Added
-
-- READ DESCRIPTION: Improved handling of passwords for sensu\_user [\#1251](https://github.com/sensu/sensu-puppet/pull/1251) ([treydock](https://github.com/treydock))
-- Add check name to ArgumentError [\#1249](https://github.com/sensu/sensu-puppet/pull/1249) ([amccrea](https://github.com/amccrea))
-
-### Merged Pull Requests
-
-- Fix Windows acceptance tests and update Postgresql dependency range [\#1252](https://github.com/sensu/sensu-puppet/pull/1252) ([treydock](https://github.com/treydock))
-- Fix acceptance tests [\#1250](https://github.com/sensu/sensu-puppet/pull/1250) ([treydock](https://github.com/treydock))
-
 ## [v4.10.0](https://github.com/sensu/sensu-puppet/tree/v4.10.0) (2020-04-19)
 
 [Full Changelog](https://github.com/sensu/sensu-puppet/compare/v4.8.0...v4.10.0)
-
-### Added
-
-- Improved validations around labels and annotations [\#1245](https://github.com/sensu/sensu-puppet/pull/1245) ([treydock](https://github.com/treydock))
-- Better support for agent redact [\#1241](https://github.com/sensu/sensu-puppet/pull/1241) ([treydock](https://github.com/treydock))
-
-### Fixed
-
-- Fix sensu\_license error handling [\#1244](https://github.com/sensu/sensu-puppet/pull/1244) ([treydock](https://github.com/treydock))
-
-### Merged Pull Requests
-
-- Change how it's determined when to run specific acceptance tests [\#1243](https://github.com/sensu/sensu-puppet/pull/1243) ([treydock](https://github.com/treydock))
-- Attempt to speed up acceptance tests [\#1242](https://github.com/sensu/sensu-puppet/pull/1242) ([treydock](https://github.com/treydock))
 
 ## [v4.8.0](https://github.com/sensu/sensu-puppet/tree/v4.8.0) (2020-04-13)
 
 [Full Changelog](https://github.com/sensu/sensu-puppet/compare/v4.7.1...v4.8.0)
 
-### Added
-
-- Support defining agent annotations, labels and config entrys via defined type [\#1240](https://github.com/sensu/sensu-puppet/pull/1240) ([treydock](https://github.com/treydock))
-
 ## [v4.7.1](https://github.com/sensu/sensu-puppet/tree/v4.7.1) (2020-04-07)
 
 [Full Changelog](https://github.com/sensu/sensu-puppet/compare/v4.7.0...v4.7.1)
-
-### Fixed
-
-- Replacing invalid multibyte chars so it is 100% utf-8 [\#1237](https://github.com/sensu/sensu-puppet/pull/1237) ([mvsm](https://github.com/mvsm))
-
-### Merged Pull Requests
-
-- Postgresql examples [\#1238](https://github.com/sensu/sensu-puppet/pull/1238) ([treydock](https://github.com/treydock))
-- Fix vagrant [\#1234](https://github.com/sensu/sensu-puppet/pull/1234) ([treydock](https://github.com/treydock))
 
 ## [v4.7.0](https://github.com/sensu/sensu-puppet/tree/v4.7.0) (2020-03-21)
 
 [Full Changelog](https://github.com/sensu/sensu-puppet/compare/v4.6.0...v4.7.0)
 
-### Added
-
-- Ignore builtin sensu.io/managed\_by label [\#1228](https://github.com/sensu/sensu-puppet/pull/1228) ([treydock](https://github.com/treydock))
-
-### Merged Pull Requests
-
-- Avoid facter 4, breaks unit tests [\#1232](https://github.com/sensu/sensu-puppet/pull/1232) ([treydock](https://github.com/treydock))
-- Add example usage for LDAP [\#1231](https://github.com/sensu/sensu-puppet/pull/1231) ([ghoneycutt](https://github.com/ghoneycutt))
-- Fix acceptance tests [\#1229](https://github.com/sensu/sensu-puppet/pull/1229) ([treydock](https://github.com/treydock))
-
 ## [v4.6.0](https://github.com/sensu/sensu-puppet/tree/v4.6.0) (2020-03-07)
 
 [Full Changelog](https://github.com/sensu/sensu-puppet/compare/v4.5.1...v4.6.0)
-
-### Added
-
-- Allow agents to have subscriptions defined as a resource [\#1227](https://github.com/sensu/sensu-puppet/pull/1227) ([treydock](https://github.com/treydock))
-
-### Fixed
-
-- Fix issue where absent HOME would break Dir.home [\#1226](https://github.com/sensu/sensu-puppet/pull/1226) ([treydock](https://github.com/treydock))
-
-### Merged Pull Requests
-
-- Fix to tests to work with Bolt 2 [\#1225](https://github.com/sensu/sensu-puppet/pull/1225) ([treydock](https://github.com/treydock))
-- Lint and CI fixes [\#1224](https://github.com/sensu/sensu-puppet/pull/1224) ([treydock](https://github.com/treydock))
 
 ## [v4.5.1](https://github.com/sensu/sensu-puppet/tree/v4.5.1) (2020-02-12)
 
